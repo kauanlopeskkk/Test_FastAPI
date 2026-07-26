@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+test_fastapi.egg-info/PKG-INFO
+test_fastapi.egg-info/SOURCES.txt
+test_fastapi.egg-info/dependency_links.txt
+test_fastapi.egg-info/requires.txt
+test_fastapi.egg-info/top_level.txt
+tests/test_taks_endpoint.py
